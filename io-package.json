@@ -131,6 +131,7 @@
     ],
     "platform": "Javascript/Node.js",
     "mode": "daemon",
+    "declareUsedResources": false,
     "icon": "kodi.png",
     "enabled": false,
     "messagebox": true,
