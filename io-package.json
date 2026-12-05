@@ -131,6 +131,7 @@
     ],
     "platform": "Javascript/Node.js",
     "mode": "daemon",
+    "declareUsedResources": false,
     "icon": "kodi.png",
     "enabled": false,
     "messagebox": true,
@@ -146,7 +147,9 @@
     "loglevel": "info",
     "tier": 2,
     "type": "multimedia",
-    "localLink": "%web_protocol%://%native_ip%:%native_portweb%",
+    "localLinks": {
+        "_default": "%web_protocol%://%native_ip%:%native_portweb%"
+    },
     "connectionType": "local",
     "dataSource": "push",
     "restartAdapters": [

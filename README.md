@@ -125,11 +125,11 @@ You can execute one of the following actions:
 -->
 
 ### **WORK IN PROGRESS**
+- (@GermanBluefox) The port of Kodi (`native.port`) is no longer listed by js-controller 8 as a port used by the instance (`common.declareUsedResources: false`)
+- (@GermanBluefox) The link to the Kodi web interface in admin is defined in the current format (`common.localLinks`), the outdated `common.localLink` failed the package check
 - (copilot) Adapter requires node.js >= 22.19.0 now
-- (copilot) Adapter requires node.js >= 22 now
 - (copilot) Adapter requires admin >= 7.7.22 now
 - (copilot) Adapter requires js-controller >= 6.0.11 now
-- (copilot) Adapter requires admin >= 7.6.17 now
 
 ### 3.1.0 (2024-04-18)
 - (mcm1957) Adapter requires node.js >= 18 and js-controller >= 5 now
