@@ -1,8 +1,21 @@
 {
   "common": {
     "name": "kodi",
-    "version": "3.1.0",
+    "version": "3.2.0",
     "news": {
+      "3.2.0": {
+        "en": "The port of Kodi (`native.port`) is no longer listed by js-controller 8 as a port used by the instance (`common.declareUsedResources: false`)\nThe link to the Kodi web interface in admin is defined in the current format (`common.localLinks`), the outdated `common.localLink` failed the package check\nAdapter requires node.js >= 22.19.0 now\nAdapter requires admin >= 7.7.22 now\nAdapter requires js-controller >= 6.0.11 now",
+        "de": "Der Port von Kodi (`native.port`) wird von js-controller 8 nicht mehr als von der Instanz benutzter Port aufgeführt (`common.declareUsedResources: false`)\nDer Link zur Kodi-Weboberfläche in admin ist im aktuellen Format definiert (`common.localLinks`), das veraltete `common.localLink` hat die Paketprüfung nicht bestanden\nDer Adapter benötigt jetzt node.js >= 22.19.0\nDer Adapter benötigt jetzt admin >= 7.7.22\nDer Adapter benötigt jetzt js-controller >= 6.0.11",
+        "ru": "Порт Kodi (`native.port`) больше не указывается js-controller 8 как порт, используемый экземпляром (`common.declareUsedResources: false`)\nСсылка на веб-интерфейс Kodi в admin задана в текущем формате (`common.localLinks`); устаревший `common.localLink` не проходил проверку пакета\nТеперь адаптеру требуется node.js >= 22.19.0\nТеперь адаптеру требуется admin >= 7.7.22\nТеперь адаптеру требуется js-controller >= 6.0.11",
+        "pt": "A porta do Kodi (`native.port`) não é mais listada pelo js-controller 8 como porta usada pela instância (`common.declareUsedResources: false`)\nO link para a interface web do Kodi no admin é definido no formato atual (`common.localLinks`); o `common.localLink` desatualizado falhava na verificação do pacote\nO adaptador agora requer node.js >= 22.19.0\nO adaptador agora requer admin >= 7.7.22\nO adaptador agora requer js-controller >= 6.0.11",
+        "nl": "De poort van Kodi (`native.port`) wordt door js-controller 8 niet langer vermeld als poort die door de instantie wordt gebruikt (`common.declareUsedResources: false`)\nDe link naar de webinterface van Kodi in admin is gedefinieerd in het huidige formaat (`common.localLinks`); het verouderde `common.localLink` faalde bij de pakketcontrole\nDe adapter vereist nu node.js >= 22.19.0\nDe adapter vereist nu admin >= 7.7.22\nDe adapter vereist nu js-controller >= 6.0.11",
+        "fr": "Le port de Kodi (`native.port`) n'est plus répertorié par js-controller 8 comme port utilisé par l'instance (`common.declareUsedResources: false`)\nLe lien vers l'interface web de Kodi dans admin est défini au format actuel (`common.localLinks`) ; l'ancien `common.localLink` échouait à la vérification du paquet\nL'adaptateur nécessite désormais node.js >= 22.19.0\nL'adaptateur nécessite désormais admin >= 7.7.22\nL'adaptateur nécessite désormais js-controller >= 6.0.11",
+        "it": "La porta di Kodi (`native.port`) non è più elencata da js-controller 8 come porta usata dall'istanza (`common.declareUsedResources: false`)\nIl link all'interfaccia web di Kodi in admin è definito nel formato attuale (`common.localLinks`); l'obsoleto `common.localLink` non superava il controllo del pacchetto\nL'adattatore ora richiede node.js >= 22.19.0\nL'adattatore ora richiede admin >= 7.7.22\nL'adattatore ora richiede js-controller >= 6.0.11",
+        "es": "El puerto de Kodi (`native.port`) ya no aparece en js-controller 8 como puerto usado por la instancia (`common.declareUsedResources: false`)\nEl enlace a la interfaz web de Kodi en admin se define en el formato actual (`common.localLinks`); el obsoleto `common.localLink` no pasaba la comprobación del paquete\nEl adaptador ahora necesita node.js >= 22.19.0\nEl adaptador ahora necesita admin >= 7.7.22\nEl adaptador ahora necesita js-controller >= 6.0.11",
+        "pl": "Port Kodi (`native.port`) nie jest już wymieniany przez js-controller 8 jako port używany przez instancję (`common.declareUsedResources: false`)\nLink do interfejsu WWW Kodi w admin jest zdefiniowany w aktualnym formacie (`common.localLinks`); przestarzały `common.localLink` nie przechodził kontroli pakietu\nAdapter wymaga teraz node.js >= 22.19.0\nAdapter wymaga teraz admin >= 7.7.22\nAdapter wymaga teraz js-controller >= 6.0.11",
+        "uk": "Порт Kodi (`native.port`) більше не вказується js-controller 8 як порт, який використовує екземпляр (`common.declareUsedResources: false`)\nПосилання на веб-інтерфейс Kodi в admin задано в поточному форматі (`common.localLinks`); застарілий `common.localLink` не проходив перевірку пакета\nТепер адаптеру потрібен node.js >= 22.19.0\nТепер адаптеру потрібен admin >= 7.7.22\nТепер адаптеру потрібен js-controller >= 6.0.11",
+        "zh-cn": "js-controller 8 不再将 Kodi 的端口（`native.port`）列为实例使用的端口（`common.declareUsedResources: false`）\nadmin 中指向 Kodi 网页界面的链接改用当前格式（`common.localLinks`）定义，过时的 `common.localLink` 无法通过软件包检查\n适配器现在需要 node.js >= 22.19.0\n适配器现在需要 admin >= 7.7.22\n适配器现在需要 js-controller >= 6.0.11"
+      },
       "3.1.0": {
         "en": "Adapter requires node.js >= 18 and js-controller >= 5 now\nDependencies have been updated",
         "de": "Adapter benötigt node.js >= 18 und js-controller >= 5 jetzt\nAbhängigkeiten wurden aktualisiert",
@@ -80,19 +93,6 @@
         "pl": "changed css classes\nfixed error",
         "zh-cn": "changed css classes\nfixed error",
         "uk": "змінені класи css\nвиправлена ​​помилка"
-      },
-      "2.0.3": {
-        "en": "fixed thumbnails widget\nfixed info.tagline",
-        "de": "fixed thumbnails widget\nfixed info.tagline",
-        "ru": "fixed thumbnails widget\nfixed info.tagline",
-        "pt": "fixed thumbnails widget\nfixed info.tagline",
-        "nl": "fixed thumbnails widget\nfixed info.tagline",
-        "fr": "fixed thumbnails widget\nfixed info.tagline",
-        "it": "fixed thumbnails widget\nfixed info.tagline",
-        "es": "fixed thumbnails widget\nfixed info.tagline",
-        "pl": "fixed thumbnails widget\nfixed info.tagline",
-        "zh-cn": "fixed thumbnails widget\nfixed info.tagline",
-        "uk": "виправлений віджет мініатюр\nвиправлений info.tagline"
       }
     },
     "titleLang": {
@@ -148,7 +148,7 @@
     "tier": 2,
     "type": "multimedia",
     "localLinks": {
-        "_default": "%web_protocol%://%native_ip%:%native_portweb%"
+      "_default": "%web_protocol%://%native_ip%:%native_portweb%"
     },
     "connectionType": "local",
     "dataSource": "push",
